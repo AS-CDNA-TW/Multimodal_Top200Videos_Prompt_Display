@@ -1,0 +1,69 @@
+/* style.css */
+@font-face {
+    font-family: "Iansui";
+    src: url("./fonts/Iansui-Regular.ttf") format("truetype");
+}
+
+body {
+    font-family: "Iansui", "Inter", sans-serif;
+}
+
+/* 自定義捲動條 */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6; /* 選擇性：調低透明度讓外觀更符合禁用狀態 */
+}
+
+/* Videos 頁籤右下角 To Top 按鈕 */
+.video-to-top-btn {
+    position: fixed;
+    right: 28px;
+    bottom: 28px;
+    z-index: 80;
+
+    width: 36px;
+    height: 36px;
+    border-radius: 9999px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #bfdbfe;
+    background: rgba(47, 69, 119, 0.92);
+    border: 1px solid rgba(86, 148, 249, 0.65);
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.45);
+
+    cursor: pointer;
+    transition:
+        transform 0.18s ease,
+        background 0.18s ease,
+        border-color 0.18s ease,
+        color 0.18s ease;
+}
+
+.video-to-top-btn:hover {
+    transform: translateY(-3px);
+    color: #ffffff;
+    background: rgba(37, 99, 235, 0.95);
+    border-color: rgba(147, 197, 253, 0.9);
+}
+
+.video-to-top-btn:active {
+    transform: translateY(0);
+}
